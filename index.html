@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bridgerton Society — Crystal Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #8fdaf5;
+      --pink: #f5cbe1;
+      --mint: #a3f4d2;
+      --text: #2e3e60;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Lora', serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--blue), var(--pink), var(--mint));
+      background-attachment: fixed;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+    header {
+      position: fixed; top:0; width:100%;
+      padding:20px 8%; display:flex; justify-content:space-between; align-items:center;
+      background: rgba(255,255,255,0.2); backdrop-filter: blur(12px);
+      border-bottom:1px solid rgba(255,255,255,0.3); z-index:100;
+      transition:0.3s;
+    }
+    header.scrolled {
+      background: rgba(255,255,255,0.6);
+      padding:10px 8%;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size:1.8rem; color: var(--text); letter-spacing:2px;
+    }
+    nav ul { list-style:none; display:flex; gap:20px; }
+    nav a { text-decoration:none; color: var(--text); font-weight:600; transition:0.3s; }
+    nav a:hover { color: var(--blue); }
+
+    .couple-block {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 60px;
+    align-items: center;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+
+  .couple‑img {
+    width: 200px;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+
+  .couple-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+
+  .couple-info p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+
+    section.page { min-height:100vh; padding:120px 10%; display:none; text-align:center; }
+    section.page.active { display:block; animation: fadeIn 1s ease; }
+    .page h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem; margin-bottom:20px;
+    }
+    .page p { max-width:700px; margin:0 auto; line-height:1.6; }
+
+    .hero {
+      height:100vh; display:flex; justify-content:center; align-items:center;
+      padding:0 10%; text-align:center;
+      background: linear-gradient(120deg, rgba(255,255,255,0.3), rgba(255,255,255,0.1)),
+                  url('https://images.unsplash.com/photo-1526318472351-bc6f02c1f98c?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+    }
+    .glass-box {
+      background: rgba(255,255,255,0.3); backdrop-filter: blur(20px);
+      padding:60px; border-radius:20px; box-shadow:0 8px 30px rgba(255,255,255,0.3);
+    }
+    h1 {
+      font-family:'Playfair Display', serif;
+      font-size:3rem;
+      background: linear-gradient(120deg, var(--text), var(--blue), var(--pink));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p { font-size:1.2rem; max-width:600px; margin-top:15px; opacity:0.9; }
+    .btn {
+      margin-top:30px; padding:14px 36px;
+      background: rgba(255,255,255,0.3); border:2px solid rgba(255,255,255,0.6);
+      border-radius:12px; font-family:'Playfair Display', serif; font-weight:700;
+      color: var(--text); font-size:1.1rem; cursor:pointer;
+      backdrop-filter: blur(10px); box-shadow:0 4px 15px rgba(255,255,255,0.3);
+      position:relative; overflow:hidden; transition:0.4s ease;
+    }
+    .btn::after {
+      content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 70%);
+      opacity:0; transition:0.5s;
+    }
+    .btn:hover::after { opacity:1; transform:rotate(45deg); }
+    .btn:hover { background: rgba(255,255,255,0.5); box-shadow:0 0 25px rgba(255,255,255,0.6); transform:scale(1.05); }
+
+    .form-box {
+      background: rgba(255,255,255,0.4); backdrop-filter: blur(10px);
+      border-radius:16px; padding:40px; max-width:600px; margin:0 auto;
+      box-shadow:0 4px 20px rgba(0,0,0,0.1);
+    }
+    .form-box input, .form-box select, .form-box button {
+      width:100%; padding:14px 16px; margin-top:14px;
+      border-radius:8px; border:1px solid rgba(0,0,0,0.2); font-size:1rem;
+    }
+    .form-box button {
+      margin-top:20px; background: var(--blue); color: #fff; border:none;
+      font-weight:600; cursor:pointer; transition:0.3s;
+    }
+    .form-box button:hover { background: var(--mint); }
+
+    
+    .modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex; justify-content: center; align-items: center;
+  opacity: 0; pointer-events: none;
+  transition: 0.3s;
+  z-index: 200;
+}
+
+.modal.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-content {
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  padding: 30px 20px;
+  max-width: 400px; /* уменьшили ширину */
+  text-align: center;
+  position: relative;
+  box-shadow: 0 6px 20px rgba(255,255,255,0.3);
+  animation: fadeIn 0.4s ease;
+}
+
+.modal-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem; /* меньше размер заголовка */
+  margin-bottom: 15px;
+}
+
+.modal-content p {
+  font-size: 1rem; /* меньше текст */
+  line-height: 1.4;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px; right: 12px; /* чуть меньше отступ */
+  background: none; border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: var(--text);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+  </style>
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">Bridgerton Society</div>
+  <nav>
+    <ul>
+      <li><a href="#home" class="nav-link active">Главная</a></li>
+      <li><a href="#schedule" class="nav-link">Расписание бала</a></li>
+      <li><a href="#characters" class="nav-link">Персонажи</a></li>
+      <li><a href="#fashion" class="nav-link">Мода</a></li>
+      <li><a href="#history" class="nav-link">История</a></li>
+      <li><a href="#quiz" class="nav-link">Кто ты?</a></li>
+      <li><a href="#registerCommunity" class="nav-link">Сообщество</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Главная -->
+<section id="home" class="hero page active">
+  <div class="glass-box">
+    <h1>Сияние нового сезона</h1>
+    <p>Кристальные балы, шелковый бриз и свет Regency.<br>Добро пожаловать в новый мир Бриджертонов.</p>
+    <button class="btn" id="openModal">Приглашение на бал</button>
+  </div>
+</section>
+
+<!-- Расписание бала -->
+<section id="schedule" class="page">
+  <h2>Расписание бала</h2>
+  <div class="form-box">
+    <p>Здесь будет список балов с датами и темами.</p>
+  </div>
+</section>
+
+<!-- Персонажи -->
+<section id="characters" class="page">
+  <h2>Персонажи</h2>
+  <div class="couple-block">
+  <img src="Daphne Bridgerton (1).jpg" alt="Daphne Bridgerton & Simon Basset" class="couple‑img">
+  <div class="couple-info">
+    <h3>Daphne Bridgerton & Simon Basset</h3>
+    <p>Краткий текст: как они встретились, что преодолели, как стала их история.</p>
+  </div>
+</section>
+
+<!-- Мода -->
+<section id="fashion" class="page">
+  <h2>Мода</h2>
+  <p>Контент о моде и эстетике будет добавлен.</p>
+</section>
+
+<!-- История -->
+<section id="history" class="page">
+  <h2>История Бриджертонов</h2>
+  <div class="couple-block">
+  <img src="Daphne Bridgerton (1).jpg" alt="Daphne Bridgerton & Simon Basset" class="couple‑img">
+  <div class="couple-info">
+    <h3>Daphne Bridgerton & Simon Basset</h3>
+    <p>Краткий текст: как они встретились, что преодолели, как стала их история.</p>
+  </div>
+</div>
+
+</section>
+
+<!-- Кто ты? -->
+<section id="quiz" class="page">
+  <h2>Кто ты?</h2>
+  <p>Интерактивный тест будет здесь.</p>
+</section>
+
+<!-- Сообщество -->
+<section id="registerCommunity" class="page">
+  <h2>Регистрация в сообщество</h2>
+  <div class="form-box">
+    <form id="communityForm">
+      <input type="text" id="commName" placeholder="Ваше имя" required>
+      <input type="email" id="commEmail" placeholder="Ваш email" required>
+      <button type="submit">Присоединиться</button>
+    </form>
+    <p id="commThank" style="display:none; margin-top:20px; font-weight:600; color:var(--blue);">Спасибо! Вы в нашем обществе.</p>
+  </div>
+</section>
+
+<footer style="padding:40px 10%; text-align:center; font-size:0.9rem; color: var(--text);">
+  © 2025 Bridgerton Society — Crystal Edition. Все права защищены.
+</footer>
+
+<!-- Модальное окно приглашения на бал -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeModal">&times;</button>
+    <h2>Приглашение на Кристальный Бал Bridgerton</h2>
+    <p>Вы приглашены на уникальное мероприятие. Пожалуйста, выберите дату и тематику бала:</p>
+    <div class="form-box">
+      <form id="ballForm">
+        <input type="text" id="ballName" placeholder="Ваше имя" required>
+        <input type="email" id="ballEmail" placeholder="Ваш email" required>
+        <label for="ballDate">Дата бала:</label>
+        <select id="ballDate" required>
+          <option value="">-- выберите дату --</option>
+          <option value="2025‑11‑10">10 ноября 2025</option>
+          <option value="2025‑12‑01">01 декабря 2025</option>
+        </select>
+        <label for="ballTheme">Тематика бала:</label>
+        <select id="ballTheme" required>
+          <option value="">-- выберите тематику --</option>
+          <option value="oceanPearl">Океан жемчуга</option>
+          <option value="lavenderFever">Лавандовая лихорадка</option>
+        </select>
+        <button type="submit" class="btn">Я буду участвовать!</button>
+      </form>
+      <p id="ballThank" style="display:none; margin-top:20px; font-weight:600; color:var(--blue);">Спасибо! Ваша заявка принята.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Меню: изменение стиля header при прокрутке
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Навигация по разделам без перезагрузки
+  const navLinks = document.querySelectorAll('.nav-link');
+  const pages = document.querySelectorAll('.page');
+  navLinks.forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href').replace('#','');
+      pages.forEach(p => p.classList.remove('active'));
+      const targetSection = document.getElementById(targetId);
+      if (targetSection) {
+        targetSection.classList.add('active');
+      }
+      navLinks.forEach(l => l.classList.remove('active'));
+      link.classList.add('active');
+      window.scrollTo({ top:0, behavior:'smooth' });
+    });
+  });
+
+  // Модальное окно‑приглашение на бал
+  const openModal = document.getElementById('openModal');
+  const modal = document.getElementById('modal');
+  const closeModal = document.getElementById('closeModal');
+  const ballForm = document.getElementById('ballForm');
+  const ballThank = document.getElementById('ballThank');
+
+  // Показать модалку один раз
+  if (!localStorage.getItem('ballInvitationShown')) {
+    modal.classList.add('active');
+    localStorage.setItem('ballInvitationShown','yes');
+  }
+
+  if (openModal) {
+    openModal.addEventListener('click', () => {
+      modal.classList.add('active');
+    });
+  }
+  if (closeModal) {
+    closeModal.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+  }
+  if (modal) {
+    modal.addEventListener('click', e => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+      }
+    });
+  }
+  if (ballForm) {
+    ballForm.addEventListener('submit', e => {
+      e.preventDefault();
+      ballForm.style.display = 'none';
+      if (ballThank) ballThank.style.display = 'block';
+      // Здесь можно добавить отправку данных на сервер
+    });
+  }
+
+  // Регистрация в сообщество
+  const communityForm = document.getElementById('communityForm');
+  const commThank = document.getElementById('commThank');
+  if (communityForm) {
+    communityForm.addEventListener('submit', e => {
+      e.preventDefault();
+      communityForm.style.display = 'none';
+      if (commThank) commThank.style.display = 'block';
+      // Здесь можно добавить отправку данных на сервер
+    });
+  }
+</script>
+
+</body> 
+</html>

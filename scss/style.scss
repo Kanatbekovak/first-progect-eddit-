@@ -1,0 +1,156 @@
+// :root {
+//     --accent: #ff4c00;
+//     --bg: #0d0d0d;
+//     --text: #f0f0f0;
+//     --font-main: 'Poppins', sans-serif;
+// }
+// * {
+//     margin: 0;
+//     padding: 0;
+//     box-sizing: border-box;
+// }
+// body {
+//     font-family: var(--font-main);
+//     background-color: var(--bg);
+//     color: var(--text);
+//     overflow-x: hidden;
+//     line-height: 1.6;
+//     scroll-behavior: smooth;
+// }
+// a {
+//     color: var(--accent);
+//     text-decoration: none;
+// }
+
+    
+//     header {
+//       position: fixed;
+//       top: 0;
+//       left: 0;
+//       width: 100%;
+//       padding: 20px 5%;
+//       display: flex;
+//       justify-content: space-between;
+//       align-items: center;
+//       background: rgba(0, 0, 0, 0.5);
+//       backdrop-filter: blur(8px);
+//       z-index: 10;
+//       transition: 0.3s;
+//     }
+//     header.scrolled {
+//       background: rgba(0, 0, 0, 0.9);
+//       padding: 10px 5%;
+//     }
+//     .logo {
+//       font-weight: 700;
+//       font-size: 1.5rem;
+//       color: var(--accent);
+//       letter-spacing: 2px;
+//     }
+//     nav ul {
+//       display: flex;
+//       gap: 20px;
+//       list-style: none;
+//     }
+//     nav a:hover {
+//       color: white;
+//     }
+
+//     /* ====== ГЕРОЙ ====== */
+//     .hero {
+//       height: 100vh;
+//       display: flex;
+//       align-items: center;
+//       justify-content: center;
+//       text-align: center;
+//       background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.9)), 
+//                   url('https://picsum.photos/1920/1080?blur=3') center/cover no-repeat;
+//       color: white;
+//       flex-direction: column;
+//       padding: 0 10%;
+//     }
+//     .hero h1 {
+//       font-size: 3rem;
+//       max-width: 700px;
+//       animation: fadeInUp 1s ease forwards;
+//     }
+//     .hero p {
+//       margin-top: 15px;
+//       max-width: 500px;
+//       opacity: 0.8;
+//     }
+//     .hero button {
+//       margin-top: 30px;
+//       padding: 12px 28px;
+//       background: var(--accent);
+//       border: none;
+//       border-radius: 6px;
+//       color: white;
+//       font-size: 1rem;
+//       cursor: pointer;
+//       transition: 0.3s;
+//     }
+//     .hero button:hover {
+//       transform: scale(1.05);
+//       background: #ff6120;
+//     }
+
+//     /* ====== СЕКЦИИ ====== */
+//     section {
+//       padding: 100px 10%;
+//       max-width: 1200px;
+//       margin: 0 auto;
+//     }
+//     section h2 {
+//       font-size: 2rem;
+//       text-align: center;
+//       margin-bottom: 50px;
+//       color: var(--accent);
+//     }
+
+//     .about {
+//       display: grid;
+//       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+//       gap: 40px;
+//       align-items: center;
+//     }
+//     .about img {
+//       width: 100%;
+//       border-radius: 10px;
+//       box-shadow: 0 0 20px rgba(255,255,255,0.1);
+//     }
+
+//     .gallery {
+//       display: grid;
+//       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+//       gap: 20px;
+//     }
+//     .gallery img {
+//       width: 100%;
+//       border-radius: 8px;
+//       transition: 0.4s;
+//       cursor: pointer;
+//     }
+//     .gallery img:hover {
+//       transform: scale(1.05);
+//     }
+
+//     /* ====== ФУТЕР ====== */
+//     footer {
+//       text-align: center;
+//       padding: 40px 10%;
+//       background: #0a0a0a;
+//       border-top: 1px solid rgba(255,255,255,0.1);
+//     }
+
+//     /* ====== АНИМАЦИИ ====== */
+//     @keyframes fadeInUp {
+//       from { opacity: 0; transform: translateY(20px); }
+//       to { opacity: 1; transform: translateY(0); }
+//     }
+
+//     /* ====== АДАПТИВ ====== */
+//     @media (max-width: 768px) {
+//       .hero h1 { font-size: 2rem; }
+//       nav ul { display: none; } /* можно добавить бургер */
+//     }
