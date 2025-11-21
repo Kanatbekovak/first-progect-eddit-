@@ -1,0 +1,179 @@
+
+.schedule-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#schedule {
+    padding-top: 140px; /* чтобы календарь не прятался под header */
+}
+
+
+.ball-card {
+    background: #ffffff;
+    border: 1px solid #e6d9c6;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.ball-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.ball-card h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #7c4a2d;
+}
+
+.ball-date,
+.ball-location {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.ball-desc {
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+
+.calendar-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 20px 0;
+    font-size: 22px;
+}
+
+.calendar-header button {
+    padding: 5px 10px;
+    font-size: 20px;
+    cursor: pointer;
+    border: none;
+    background: #f0e6ff;
+    border-radius: 6px;
+}
+
+.calendar-weekdays {
+    width: 320px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.calendar {
+    width: 320px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+.calendar-day {
+    padding: 10px 0;
+    border: 1px solid #d6c6f0;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.calendar-day:hover {
+    background: #f3eaff;
+}
+
+.calendar-day.event {
+    background: #eadcff;
+    border-color: #8c5eff;
+    font-weight: bold;
+    color: #4b0082;
+}
+
+.events-container {
+    margin-top: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ball-card {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+.day-info {
+    margin-top: 3px;
+    font-size: 10px;
+    line-height: 1.1;
+}
+
+.day-group {
+    font-weight: bold;
+    color: #3a63ff;
+}
+
+.day-participants {
+    color: #222;
+}
+
+
+
+
+#ball-venues {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 10%;
+    text-align: center;
+}
+
+.venues-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.venue-card {
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.venue-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.venue-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.venue-card h3 {
+    color: var(--purple);
+    margin-bottom: 5px;
+}
+
+.venue-card p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}

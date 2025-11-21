@@ -1,382 +1,338 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bridgerton Society — Crystal Edition</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --blue: #8fdaf5;
-      --pink: #f5cbe1;
-      --mint: #a3f4d2;
-      --text: #2e3e60;
-    }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body {
-      font-family: 'Lora', serif;
-      color: var(--text);
-      background: linear-gradient(135deg, var(--blue), var(--pink), var(--mint));
-      background-attachment: fixed;
-      overflow-x: hidden;
-      scroll-behavior: smooth;
-    }
-    header {
-      position: fixed; top:0; width:100%;
-      padding:20px 8%; display:flex; justify-content:space-between; align-items:center;
-      background: rgba(255,255,255,0.2); backdrop-filter: blur(12px);
-      border-bottom:1px solid rgba(255,255,255,0.3); z-index:100;
-      transition:0.3s;
-    }
-    header.scrolled {
-      background: rgba(255,255,255,0.6);
-      padding:10px 8%;
-    }
-    .logo {
-      font-family: 'Playfair Display', serif;
-      font-size:1.8rem; color: var(--text); letter-spacing:2px;
-    }
-    nav ul { list-style:none; display:flex; gap:20px; }
-    nav a { text-decoration:none; color: var(--text); font-weight:600; transition:0.3s; }
-    nav a:hover { color: var(--blue); }
-
-    .couple-block {
-    display: flex;
-    gap: 24px;
-    margin-bottom: 60px;
-    align-items: center;
-    background: rgba(255,255,255,0.4);
-    backdrop-filter: blur(10px);
-    padding: 30px;
-    border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  }
-
-  .couple‑img {
-    width: 200px;
-    border-radius: 12px;
-    object-fit: cover;
-  }
-
-  .couple-info h3 {
-    font-family: 'Playfair Display', serif;
-    font-size: 1.8rem;
-    margin-bottom: 10px;
-    color: var(--text);
-  }
-
-  .couple-info p {
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--text);
-  }
-
-
-    section.page { min-height:100vh; padding:120px 10%; display:none; text-align:center; }
-    section.page.active { display:block; animation: fadeIn 1s ease; }
-    .page h2 {
-      font-family:'Playfair Display', serif;
-      font-size:2.2rem; margin-bottom:20px;
-    }
-    .page p { max-width:700px; margin:0 auto; line-height:1.6; }
-
-    .hero {
-      height:100vh; display:flex; justify-content:center; align-items:center;
-      padding:0 10%; text-align:center;
-      background: linear-gradient(120deg, rgba(255,255,255,0.3), rgba(255,255,255,0.1)),
-                  url('https://images.unsplash.com/photo-1526318472351-bc6f02c1f98c?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
-    }
-    .glass-box {
-      background: rgba(255,255,255,0.3); backdrop-filter: blur(20px);
-      padding:60px; border-radius:20px; box-shadow:0 8px 30px rgba(255,255,255,0.3);
-    }
-    h1 {
-      font-family:'Playfair Display', serif;
-      font-size:3rem;
-      background: linear-gradient(120deg, var(--text), var(--blue), var(--pink));
-      -webkit-background-clip:text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero p { font-size:1.2rem; max-width:600px; margin-top:15px; opacity:0.9; }
-    .btn {
-      margin-top:30px; padding:14px 36px;
-      background: rgba(255,255,255,0.3); border:2px solid rgba(255,255,255,0.6);
-      border-radius:12px; font-family:'Playfair Display', serif; font-weight:700;
-      color: var(--text); font-size:1.1rem; cursor:pointer;
-      backdrop-filter: blur(10px); box-shadow:0 4px 15px rgba(255,255,255,0.3);
-      position:relative; overflow:hidden; transition:0.4s ease;
-    }
-    .btn::after {
-      content:''; position:absolute; top:-50%; left:-50%; width:200%; height:200%;
-      background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 70%);
-      opacity:0; transition:0.5s;
-    }
-    .btn:hover::after { opacity:1; transform:rotate(45deg); }
-    .btn:hover { background: rgba(255,255,255,0.5); box-shadow:0 0 25px rgba(255,255,255,0.6); transform:scale(1.05); }
-
-    .form-box {
-      background: rgba(255,255,255,0.4); backdrop-filter: blur(10px);
-      border-radius:16px; padding:40px; max-width:600px; margin:0 auto;
-      box-shadow:0 4px 20px rgba(0,0,0,0.1);
-    }
-    .form-box input, .form-box select, .form-box button {
-      width:100%; padding:14px 16px; margin-top:14px;
-      border-radius:8px; border:1px solid rgba(0,0,0,0.2); font-size:1rem;
-    }
-    .form-box button {
-      margin-top:20px; background: var(--blue); color: #fff; border:none;
-      font-weight:600; cursor:pointer; transition:0.3s;
-    }
-    .form-box button:hover { background: var(--mint); }
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridgerton Society</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
     
-    .modal {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  background: rgba(0,0,0,0.6);
-  display: flex; justify-content: center; align-items: center;
-  opacity: 0; pointer-events: none;
-  transition: 0.3s;
-  z-index: 200;
-}
-
-.modal.active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.modal-content {
-  background: rgba(255,255,255,0.4);
-  backdrop-filter: blur(15px);
-  border-radius: 16px;
-  padding: 30px 20px;
-  max-width: 400px; /* уменьшили ширину */
-  text-align: center;
-  position: relative;
-  box-shadow: 0 6px 20px rgba(255,255,255,0.3);
-  animation: fadeIn 0.4s ease;
-}
-
-.modal-content h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 1.5rem; /* меньше размер заголовка */
-  margin-bottom: 15px;
-}
-
-.modal-content p {
-  font-size: 1rem; /* меньше текст */
-  line-height: 1.4;
-}
-
-.close-btn {
-  position: absolute;
-  top: 12px; right: 12px; /* чуть меньше отступ */
-  background: none; border: none;
-  font-size: 1.2rem;
-  cursor: pointer;
-  color: var(--text);
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-  </style>
 </head>
 <body>
+    <header id="header">
+        <div class="logo">Bridgerton Society</div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="nav-link active">Главная</a></li>
+                <li><a href="pages/bal.html" class="nav-link">Расписание балов</a></li>
+                <li><a href="pages/characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="pages/history.html" class="nav-link">История</a></li>
+                <li><a href="pages/test.html" class="nav-link">Кто ты?</a></li>
+                <li><a href="pages/society.html" class="nav-link">Сообщество</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<header id="header">
-  <div class="logo">Bridgerton Society</div>
-  <nav>
-    <ul>
-      <li><a href="#home" class="nav-link active">Главная</a></li>
-      <li><a href="#schedule" class="nav-link">Расписание бала</a></li>
-      <li><a href="#characters" class="nav-link">Персонажи</a></li>
-      <li><a href="#fashion" class="nav-link">Мода</a></li>
-      <li><a href="#history" class="nav-link">История</a></li>
-      <li><a href="#quiz" class="nav-link">Кто ты?</a></li>
-      <li><a href="#registerCommunity" class="nav-link">Сообщество</a></li>
-    </ul>
-  </nav>
-</header>
+    
 
-<!-- Главная -->
-<section id="home" class="hero page active">
-  <div class="glass-box">
-    <h1>Сияние нового сезона</h1>
-    <p>Кристальные балы, шелковый бриз и свет Regency.<br>Добро пожаловать в новый мир Бриджертонов.</p>
-    <button class="btn" id="openModal">Приглашение на бал</button>
-  </div>
+    <!-- Главная -->
+    <section id="home" class="page active">
+    <!-- Hero Section (оставляем как есть) -->
+    <div class="hero">
+        <div class="glass-box">
+            <h1>Сияние нового сезона</h1>
+            <p>Кристальные балы, шелковый бриз и свет Regency.<br>Добро пожаловать в новый мир Бриджертонов.</p>
+            <button class="btn" id="openModal">Приглашение на бал</button>
+        </div>
+    </div>
+    <!-- Main Content -->
+    <div class="home-content">
+        <!-- Предисловие -->
+        <div class="preface-section">
+            <div class="preface-content">
+                <h2>О мире Бриджертонов</h2>
+                <div class="preface-text">
+                    <p>В основе сюжета - жизнь семьи Бриджертон, состоящей из вдовствующей виконтессы Виолетт Бриджертон и её восьмерых детей, каждый из которых ищет любовь и счастье в высшем обществе Лондона эпохи Регентства.</p>
+                    <p>На фоне бальных залов, светских сплетен и интриг разворачиваются истории настоящей любви, преодолевающей социальные условности и личные трагедии. Все это происходит под пристальным наблюдением таинственной Леди Уистлдаун, чьи еженедельные памфлеты будоражат всё общество.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Сезоны в горизонтальном ряду -->
+        <div class="seasons-section">
+            <h2>Сезоны</h2>
+            <div class="seasons-grid">
+                <div class="season-card">
+                    <div class="season-poster" style="background: linear-gradient(135deg, #8B4513, #D2691E);">
+                        <div class="season-number">1</div>
+                    </div>
+                    <div class="season-info">
+                        <h3>Дафна и Герцог</h3>
+                        <p>Первый сезон знакомит нас с Дафной Бриджертон и Саймоном Бассетом, герцогом Гастингса.</p>
+                        <div class="season-highlight">💎 Притворный роман</div>
+                        <div class="season-highlight">🌹 Настоящая страсть</div>
+                    </div>
+                </div>
+
+                <div class="season-card">
+                    <div class="season-poster" style="background: linear-gradient(135deg, #2F4F4F, #708090);">
+                        <div class="season-number">2</div>
+                    </div>
+                    <div class="season-info">
+                        <h3>Энтони и Кейт</h3>
+                        <p>Второй сезон посвящен виконту Энтони Бриджертону и Кейт Шарма.</p>
+                        <div class="season-highlight">🎯 Соперничество</div>
+                        <div class="season-highlight">⚡ Непреодолимое влечение</div>
+                    </div>
+                </div>
+
+                <div class="season-card">
+                    <div class="season-poster" style="background: linear-gradient(135deg, #4B0082, #9370DB);">
+                        <div class="season-number">3</div>
+                    </div>
+                    <div class="season-info">
+                        <h3>Пенелопа и Колин</h3>
+                        <p>Третий сезон рассказывает о Пенелопе Фезерингтон и Колине Бриджертоне.</p>
+                        <div class="season-highlight">💌 Тайная любовь</div>
+                        <div class="season-highlight">📝 Секреты</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Интересные факты -->
+        <div class="facts-carousel-section">
+            <h2>Интересные факты</h2>
+            <div class="facts-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide active">
+                            <div class="fact-content">
+                                <div class="fact-text">
+                                    <h3>7500 костюмов</h3>
+                                    <p>Для создания сериала было разработано более 7500 костюмов с бюджетом в $10 миллионов. Каждый костюм был тщательно продуман и отражал характер персонажа.</p>
+                                </div>
+                                <div class="fact-media">
+                                    <div class="video-placeholder">
+                                        🎬 Видео: Закулисье создания костюмов
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="fact-content">
+                                <div class="fact-text">
+                                    <h3>Музыкальные каверы</h3>
+                                    <p>Оркестровые версии современных поп-хитов от Арианы Гранде, Билла Айлиша и других артистов создают уникальную атмосферу, сочетающую эпоху Регентства с современностью.</p>
+                                </div>
+                                <div class="fact-media">
+                                    <div class="video-placeholder">
+                                        🎬 Видео: Оркестр исполняет каверы
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="fact-content">
+                                <div class="fact-text">
+                                    <h3>Исторические локации</h3>
+                                    <p>Съемки проходили в реальных исторических особняках Великобритании, таких как Рейнхэм-Холл и Хэтфилд-Хаус, что придает сериалу аутентичность.</p>
+                                </div>
+                                <div class="fact-media">
+                                    <div class="video-placeholder">
+                                        🎬 Видео: Тур по съемочным локациям
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="fact-content">
+                                <div class="fact-text">
+                                    <h3>Тайна Леди Уистлдаун</h3>
+                                    <p>Только одна актриса знала секрет Леди Уистлдаун с самого начала съемок. Даже съемочная группа узнала правду только во время съемок финала первого сезона.</p>
+                                </div>
+                                <div class="fact-media">
+                                    <div class="video-placeholder">
+                                        🎬 Видео: Момент раскрытия тайны
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-prev">❮</button>
+                    <button class="carousel-next">❯</button>
+                </div>
+                <div class="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Последний бал -->
+        <div class="last-ball-section">
+            <h2>Последний бал сезона</h2>
+            <div class="ball-report">
+                <div class="ball-image">
+                    <div class="image-placeholder">🎭 Бал в особняке Гастингса</div>
+                </div>
+                <div class="ball-details">
+                    <h3>Зимний Бал Серебряных Снежинок</h3>
+                    <div class="event-date">15 декабря 2023</div>
+                    <div class="event-highlights">
+                        <h4>Главные события:</h4>
+                        <ul>
+                            <li>💃 Дебют младшей сестры Бриджертон - Фрэнсис</li>
+                            <li>🎭 Неожиданное появление Леди Уистлдаун</li>
+                            <li>💎 Скандальный танец между Пенелопой и Колином</li>
+                            <li>🌹 Объявление о помолвке Энтони и Кейт</li>
+                        </ul>
+                    </div>
+                    <div class="ball-quote">
+                        "Это был самый элегантный бал сезона, полный неожиданных поворотов и романтических моментов"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
-<!-- Расписание бала -->
-<section id="schedule" class="page">
-  <h2>Расписание бала</h2>
-  <div class="form-box">
-    <p>Здесь будет список балов с датами и темами.</p>
-  </div>
-</section>
-
-<!-- Персонажи -->
-<section id="characters" class="page">
-  <h2>Персонажи</h2>
-  <div class="couple-block">
-  <img src="Daphne Bridgerton (1).jpg" alt="Daphne Bridgerton & Simon Basset" class="couple‑img">
-  <div class="couple-info">
-    <h3>Daphne Bridgerton & Simon Basset</h3>
-    <p>Краткий текст: как они встретились, что преодолели, как стала их история.</p>
-  </div>
-</section>
-
-<!-- Мода -->
-<section id="fashion" class="page">
-  <h2>Мода</h2>
-  <p>Контент о моде и эстетике будет добавлен.</p>
-</section>
-
-<!-- История -->
-<section id="history" class="page">
-  <h2>История Бриджертонов</h2>
-  <div class="couple-block">
-  <img src="Daphne Bridgerton (1).jpg" alt="Daphne Bridgerton & Simon Basset" class="couple‑img">
-  <div class="couple-info">
-    <h3>Daphne Bridgerton & Simon Basset</h3>
-    <p>Краткий текст: как они встретились, что преодолели, как стала их история.</p>
-  </div>
-</div>
-
-</section>
-
-<!-- Кто ты? -->
-<section id="quiz" class="page">
-  <h2>Кто ты?</h2>
-  <p>Интерактивный тест будет здесь.</p>
-</section>
-
-<!-- Сообщество -->
-<section id="registerCommunity" class="page">
-  <h2>Регистрация в сообщество</h2>
-  <div class="form-box">
-    <form id="communityForm">
-      <input type="text" id="commName" placeholder="Ваше имя" required>
-      <input type="email" id="commEmail" placeholder="Ваш email" required>
-      <button type="submit">Присоединиться</button>
-    </form>
-    <p id="commThank" style="display:none; margin-top:20px; font-weight:600; color:var(--blue);">Спасибо! Вы в нашем обществе.</p>
-  </div>
-</section>
-
-<footer style="padding:40px 10%; text-align:center; font-size:0.9rem; color: var(--text);">
-  © 2025 Bridgerton Society — Crystal Edition. Все права защищены.
+<!-- Футер -->
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Bridgerton Society</h3>
+            <p>Официальное сообщество поклонников сериала "Бриджертоны". Присоединяйтесь к нашему обществу и окунитесь в мир элегантности и страсти эпохи Регентства.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Разделы сайта</h4>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="pages/bal.html">Расписание балов</a></li>
+                <li><a href="pages/characters.html">Персонажи</a></li>
+                <li><a href="pages/history.html">История</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <div class="contact-info">
+                <p>📧 Email: society@bridgerton.com</p>
+                <p>📱 Телеграм: @bridgerton_society</p>
+                <p>📸 Инстаграм: @bridgerton_society</p>
+                <p>🎭 Адрес: Лондон, район Мэйфэр</p>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Об авторе</h4>
+            <div class="author-info">
+                <p>Сайт создан с любовью к сериалу "Бриджертоны" и эпохе Регентства.</p>
+                <p>Все права на оригинальный контент принадлежат Netflix и Шонде Раймс.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2024 Bridgerton Society. Все права защищены. | Сделано с 💎 для истинных ценителей элегантности</p>
+    </div>
 </footer>
 
-<!-- Модальное окно приглашения на бал -->
-<div class="modal" id="modal">
-  <div class="modal-content">
-    <button class="close-btn" id="closeModal">&times;</button>
-    <h2>Приглашение на Кристальный Бал Bridgerton</h2>
-    <p>Вы приглашены на уникальное мероприятие. Пожалуйста, выберите дату и тематику бала:</p>
-    <div class="form-box">
-      <form id="ballForm">
-        <input type="text" id="ballName" placeholder="Ваше имя" required>
-        <input type="email" id="ballEmail" placeholder="Ваш email" required>
-        <label for="ballDate">Дата бала:</label>
-        <select id="ballDate" required>
-          <option value="">-- выберите дату --</option>
-          <option value="2025‑11‑10">10 ноября 2025</option>
-          <option value="2025‑12‑01">01 декабря 2025</option>
-        </select>
-        <label for="ballTheme">Тематика бала:</label>
-        <select id="ballTheme" required>
-          <option value="">-- выберите тематику --</option>
-          <option value="oceanPearl">Океан жемчуга</option>
-          <option value="lavenderFever">Лавандовая лихорадка</option>
-        </select>
-        <button type="submit" class="btn">Я буду участвовать!</button>
-      </form>
-      <p id="ballThank" style="display:none; margin-top:20px; font-weight:600; color:var(--blue);">Спасибо! Ваша заявка принята.</p>
+<!-- Модальное окно приглашения -->
+    <div class="modal" id="invitationModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            
+            <!-- Индикатор шагов -->
+            <div class="step-indicator">
+                <div class="step-dot active" id="step1Dot"></div>
+                <div class="step-dot" id="step2Dot"></div>
+                <div class="step-dot" id="step3Dot"></div>
+            </div>
+
+            <!-- Шаг 1: Регистрация -->
+            <div class="modal-step active" id="step1">
+                <h2>Регистрация на бал</h2>
+                <p>Пожалуйста, представьтесь для получения приглашения</p>
+                
+                <div class="form-group">
+                    <label for="guestName">Ваше имя и фамилия</label>
+                    <input type="text" id="guestName" placeholder="Например: Дафна Бриджертон">
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestEmail">Ваш email</label>
+                    <input type="email" id="guestEmail" placeholder="ваш@email.com">
+                </div>
+                
+                <button class="btn btn-primary" id="nextToStep2">Продолжить</button>
+            </div>
+
+            <!-- Шаг 2: Выбор бала -->
+            <div class="modal-step" id="step2">
+                <h2>Выберите бал</h2>
+                <p>Выберите мероприятие, на которое хотите получить приглашение</p>
+                
+                <div class="ball-option" data-ball="spring">
+                    <div class="ball-title">Весенний Бал Расцвета</div>
+                    <div class="ball-details">Дата: 15 апреля 2024 • Место: Сады Кенсингтона</div>
+                </div>
+                
+                <div class="ball-option" data-ball="summer">
+                    <div class="ball-title">Летний Бал Морской Пены</div>
+                    <div class="ball-details">Дата: 20 июля 2024 • Место: Брайтон Пэвильон</div>
+                </div>
+                
+                <div class="ball-option" data-ball="autumn">
+                    <div class="ball-title">Осенний Бал Золотых Листьев</div>
+                    <div class="ball-details">Дата: 12 октября 2024 • Место: Хэмптон-Корт</div>
+                </div>
+                
+                <div class="ball-option" data-ball="winter">
+                    <div class="ball-title">Зимний Бал Серебряных Снежинок</div>
+                    <div class="ball-details">Дата: 15 декабря 2024 • Место: Бленхеймский дворец</div>
+                </div>
+                
+                <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+                    <button class="btn" id="backToStep1">Назад</button>
+                    <button class="btn btn-primary" id="nextToStep3">Получить приглашение</button>
+                </div>
+            </div>
+
+            <!-- Шаг 3: Приглашение -->
+            <div class="modal-step" id="step3">
+                <h2>Ваше приглашение готово!</h2>
+                
+                <div class="invitation-card">
+                    <div class="invitation-title">ОФИЦИАЛЬНОЕ ПРИГЛАШЕНИЕ</div>
+                    <div class="guest-name" id="finalGuestName"></div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Бал:</strong> <span id="finalBallTitle"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Дата:</strong> <span id="finalBallDate"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Место:</strong> <span id="finalBallLocation"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Дресс-код:</strong> Вечерние наряды в стиле Regency
+                    </div>
+                    
+                    <div class="invitation-detail" style="margin-top: 15px; font-style: italic;">
+                        При себе иметь данное приглашение
+                    </div>
+                </div>
+                
+                <p style="margin: 20px 0;">Приглашение отправлено на ваш email</p>
+                
+                <button class="btn btn-primary" id="finishRegistration">Подтвердить присутствие</button>
+            </div>
+        </div>
     </div>
-  </div>
-</div>
 
-<script>
-  // Меню: изменение стиля header при прокрутке
-  const header = document.getElementById('header');
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 50);
-  });
-
-  // Навигация по разделам без перезагрузки
-  const navLinks = document.querySelectorAll('.nav-link');
-  const pages = document.querySelectorAll('.page');
-  navLinks.forEach(link => {
-    link.addEventListener('click', e => {
-      e.preventDefault();
-      const targetId = link.getAttribute('href').replace('#','');
-      pages.forEach(p => p.classList.remove('active'));
-      const targetSection = document.getElementById(targetId);
-      if (targetSection) {
-        targetSection.classList.add('active');
-      }
-      navLinks.forEach(l => l.classList.remove('active'));
-      link.classList.add('active');
-      window.scrollTo({ top:0, behavior:'smooth' });
-    });
-  });
-
-  // Модальное окно‑приглашение на бал
-  const openModal = document.getElementById('openModal');
-  const modal = document.getElementById('modal');
-  const closeModal = document.getElementById('closeModal');
-  const ballForm = document.getElementById('ballForm');
-  const ballThank = document.getElementById('ballThank');
-
-  // Показать модалку один раз
-  if (!localStorage.getItem('ballInvitationShown')) {
-    modal.classList.add('active');
-    localStorage.setItem('ballInvitationShown','yes');
-  }
-
-  if (openModal) {
-    openModal.addEventListener('click', () => {
-      modal.classList.add('active');
-    });
-  }
-  if (closeModal) {
-    closeModal.addEventListener('click', () => {
-      modal.classList.remove('active');
-    });
-  }
-  if (modal) {
-    modal.addEventListener('click', e => {
-      if (e.target === modal) {
-        modal.classList.remove('active');
-      }
-    });
-  }
-  if (ballForm) {
-    ballForm.addEventListener('submit', e => {
-      e.preventDefault();
-      ballForm.style.display = 'none';
-      if (ballThank) ballThank.style.display = 'block';
-      // Здесь можно добавить отправку данных на сервер
-    });
-  }
-
-  // Регистрация в сообщество
-  const communityForm = document.getElementById('communityForm');
-  const commThank = document.getElementById('commThank');
-  if (communityForm) {
-    communityForm.addEventListener('submit', e => {
-      e.preventDefault();
-      communityForm.style.display = 'none';
-      if (commThank) commThank.style.display = 'block';
-      // Здесь можно добавить отправку данных на сервер
-    });
-  }
-</script>
-
-</body> 
+    <script src="javascript/main.js"></script>
+    <script src="javascript/modal.js"></script>
+</body>
 </html>

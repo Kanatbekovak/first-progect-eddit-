@@ -1,0 +1,73 @@
+[
+    {
+        "date": "2025-12-15",
+        "title": "Зимний Бал Серебряных Снежинок",
+        "location": "Бленхеймский дворец",
+        "description": "Открытие зимнего сезона.",
+        "image": "https://plus.unsplash.com/premium_photo-1670430003598-50c3d2967942?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-12-14",
+        "title": "Бал Святого Валентина",
+        "location": "Лондонский Королевский Театр",
+        "description": "Вечер любви, романтики и изящных танцев.",
+        "image": "https://plus.unsplash.com/premium_photo-1670741355792-3d43c1b97e22?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8JUQwJUExJUQwJUIyJUQxJThGJUQxJTgyJUQwJUJFJUQwJUIzJUQwJUJFJTIwJUQwJTkyJUQwJUIwJUQwJUJCJUQwJUI1JUQwJUJEJUQxJTgyJUQwJUI4JUQwJUJEJUQwJUIwJTIwJUQwJUIyJUQwJUIwJUQwJUJCJUQxJThDJUQxJTgxJTIwJUQxJTgyJUQwJUIwJUQwJUJEJUQxJTg2JUQxJThCfGVufDB8fDB8fHww",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-12-12",
+        "title": "Весенний Бал Молодых Леди",
+        "location": "Сады Кенсингтона",
+        "description": "Представление молодых леди королевскому обществу.",
+        "image": "https://media.istockphoto.com/id/1846889239/photo/happy-charming-bride-in-white-dress-with-white-veil-and-bridesmaids-with-pink-veils-raise.webp?a=1&b=1&s=612x612&w=0&k=20&c=LT_newa1yd1VvTLuxZwbVKqEJIv8Yj4Xj0_RY27Lj7Y=",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-01",
+        "title": "Бал Королевской Академии Искусств",
+        "location": "Палата Виктории",
+        "description": "Празднование искусства, музыки и танца.",
+        "image": "https://media.istockphoto.com/id/1854863653/photo/elegant-couple-chatting-cheerfully-during-ball.webp?a=1&b=1&s=612x612&w=0&k=20&c=J9EaDJHKfhqlR25NX_PZK3RNgKHIlLhEtrJqNMkUR0A=",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-20",
+        "title": "Бал Розового Сада",
+        "location": "Сад Тюдоров",
+        "description": "Весенний бал среди роз и ароматов цветов.",
+        "image": "https://media.istockphoto.com/id/504757910/photo/pink-roses.webp?a=1&b=1&s=612x612&w=0&k=20&c=O8Qumg-6kZJOjRGIQ3cWqvjmNoH-e9bygJqKtcltzIw=",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-15",
+        "title": "Летний Бал Луны",
+        "location": "Королевский парк",
+        "description": "Ночь волшебных танцев под луной.",
+        "image": "https://images.unsplash.com/photo-1671457703190-b9e9361d58f9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8JUQwJTlCJUQwJUI1JUQxJTgyJUQwJUJEJUQwJUI4JUQwJUI5JTIwJUQwJTkxJUQwJUIwJUQwJUJCJTIwJUQwJTlCJUQxJTgzJUQwJUJEJUQxJThCfGVufDB8fDB8fHww",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-10",
+        "title": "Бал Морских Звёзд",
+        "location": "Гринвичский зал",
+        "image": "https://images.unsplash.com/photo-1487252015168-776961549aca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fCVEMCU5MSVEMCVCMCVEMCVCQiUyMCVEMCU5QyVEMCVCRSVEMSU4MCVEMSU4MSVEMCVCQSVEMCVCOCVEMSU4NSUyMCVEMCU5NyVEMCVCMiVEMSU5MSVEMCVCNyVEMCVCNHxlbnwwfHwwfHx8MA%3D%3D",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-25",
+        "title": "Бал Золотого Заката",
+        "location": "Сквер Сент-Джеймс",
+        "description": "Закатное сияние, музыка и изысканные угощения.",
+        "image": "https://media.istockphoto.com/id/475161298/photo/sunset.webp?a=1&b=1&s=612x612&w=0&k=20&c=hO78Yprikw2C7iGBeSuYDxTp5W2DTOheNogA86K59C8=",
+        "repeat": "monthly"
+    },
+    {
+        "date": "2025-11-18",
+        "title": "Бал Таинственного Леса",
+        "location": "Чарующий лес Хэмпстед",
+        "description": "Бал в стиле мистического леса с костюмами и масками.",
+        "image": "https://media.istockphoto.com/id/1181669274/photo/trees-and-lights-reflected-in-water.webp?a=1&b=1&s=612x612&w=0&k=20&c=FKAwFbdiRJFLBg3csk5ODQMu7O0tL-yDm96jT6Oof20=",
+        "repeat": "monthly"
+    }
+]

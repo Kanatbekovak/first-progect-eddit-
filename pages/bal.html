@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/bal.css">
+    <link rel="stylesheet" href="../css/modal.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="logo">Bridgerton Society</div>
+        <nav>
+            <ul>
+                <li><a href="/index.html" class="nav-link active">Главная</a></li>
+                <li><a href="/pages/bal.html" class="nav-link">Расписание балов</a></li>
+                <li><a href="/pages/characters.html" class="nav-link">Персонажи</a></li>
+                <li><a href="/pages/history.html" class="nav-link">История</a></li>
+                <li><a href="/pages/test.html" class="nav-link">Кто ты?</a></li>
+                <li><a href="/pages/society.html" class="nav-link">Сообщество</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Расписание бала -->
+    <section id="schedule">
+    
+
+    <div class="calendar-header">
+        <button id="prevMonth">←</button>
+        <span id="calendarTitle"></span>
+        <button id="nextMonth">→</button>
+    </div>
+
+    <div class="calendar-weekdays">
+        <div>Пн</div>
+        <div>Вт</div>
+        <div>Ср</div>
+        <div>Чт</div>
+        <div>Пт</div>
+        <div>Сб</div>
+        <div>Вс</div>
+    </div>
+
+    <div id="calendar" class="calendar"></div>
+
+    <div id="eventsContainer" class="events-container">
+        <h3>Балы в выбранный день:</h3>
+        <div id="eventsList"></div>
+    </div>
+
+</section>
+
+
+<section class="venues-section">
+    <h2>Места проведения балов</h2>
+<div class="venues-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:20px;"></div>
+
+</section>
+
+
+
+
+
+    <!-- Футер -->
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Bridgerton Society</h3>
+            <p>Официальное сообщество поклонников сериала "Бриджертоны". Присоединяйтесь к нашему обществу и окунитесь в мир элегантности и страсти эпохи Регентства.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Разделы сайта</h4>
+            <ul>
+                <li><a href="/index.html">Главная</a></li>
+                <li><a href="/pages/bal.html">Расписание балов</a></li>
+                <li><a href="/pages/characters.html">Персонажи</a></li>
+                <li><a href="/pages/history.html">История</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Контакты</h4>
+            <div class="contact-info">
+                <p>📧 Email: society@bridgerton.com</p>
+                <p>📱 Телеграм: @bridgerton_society</p>
+                <p>📸 Инстаграм: @bridgerton_society</p>
+                <p>🎭 Адрес: Лондон, район Мэйфэр</p>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h4>Об авторе</h4>
+            <div class="author-info">
+                <p>Сайт создан с любовью к сериалу "Бриджертоны" и эпохе Регентства.</p>
+                <p>Все права на оригинальный контент принадлежат Netflix и Шонде Раймс.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2024 Bridgerton Society. Все права защищены. | Сделано с 💎 для истинных ценителей элегантности</p>
+    </div>
+</footer>
+
+<!-- Модальное окно приглашения -->
+    <div class="modal" id="invitationModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">&times;</button>
+            
+            <!-- Индикатор шагов -->
+            <div class="step-indicator">
+                <div class="step-dot active" id="step1Dot"></div>
+                <div class="step-dot" id="step2Dot"></div>
+                <div class="step-dot" id="step3Dot"></div>
+            </div>
+
+            <!-- Шаг 1: Регистрация -->
+            <div class="modal-step active" id="step1">
+                <h2>Регистрация на бал</h2>
+                <p>Пожалуйста, представьтесь для получения приглашения</p>
+                
+                <div class="form-group">
+                    <label for="guestName">Ваше имя и фамилия</label>
+                    <input type="text" id="guestName" placeholder="Например: Дафна Бриджертон">
+                </div>
+                
+                <div class="form-group">
+                    <label for="guestEmail">Ваш email</label>
+                    <input type="email" id="guestEmail" placeholder="ваш@email.com">
+                </div>
+                
+                <button class="btn btn-primary" id="nextToStep2">Продолжить</button>
+            </div>
+
+            <!-- Шаг 2: Выбор бала -->
+            <div class="modal-step" id="step2">
+                <h2>Выберите бал</h2>
+                <p>Выберите мероприятие, на которое хотите получить приглашение</p>
+                
+                <div class="ball-option" data-ball="spring">
+                    <div class="ball-title">Весенний Бал Расцвета</div>
+                    <div class="ball-details">Дата: 15 апреля 2024 • Место: Сады Кенсингтона</div>
+                </div>
+                
+                <div class="ball-option" data-ball="summer">
+                    <div class="ball-title">Летний Бал Морской Пены</div>
+                    <div class="ball-details">Дата: 20 июля 2024 • Место: Брайтон Пэвильон</div>
+                </div>
+                
+                <div class="ball-option" data-ball="autumn">
+                    <div class="ball-title">Осенний Бал Золотых Листьев</div>
+                    <div class="ball-details">Дата: 12 октября 2024 • Место: Хэмптон-Корт</div>
+                </div>
+                
+                <div class="ball-option" data-ball="winter">
+                    <div class="ball-title">Зимний Бал Серебряных Снежинок</div>
+                    <div class="ball-details">Дата: 15 декабря 2024 • Место: Бленхеймский дворец</div>
+                </div>
+                
+                <div style="display: flex; justify-content: space-between; margin-top: 20px;">
+                    <button class="btn" id="backToStep1">Назад</button>
+                    <button class="btn btn-primary" id="nextToStep3">Получить приглашение</button>
+                </div>
+            </div>
+
+            <!-- Шаг 3: Приглашение -->
+            <div class="modal-step" id="step3">
+                <h2>Ваше приглашение готово!</h2>
+                
+                <div class="invitation-card">
+                    <div class="invitation-title">ОФИЦИАЛЬНОЕ ПРИГЛАШЕНИЕ</div>
+                    <div class="guest-name" id="finalGuestName"></div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Бал:</strong> <span id="finalBallTitle"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Дата:</strong> <span id="finalBallDate"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Место:</strong> <span id="finalBallLocation"></span>
+                    </div>
+                    
+                    <div class="invitation-detail">
+                        <strong>Дресс-код:</strong> Вечерние наряды в стиле Regency
+                    </div>
+                    
+                    <div class="invitation-detail" style="margin-top: 15px; font-style: italic;">
+                        При себе иметь данное приглашение
+                    </div>
+                </div>
+                
+                <p style="margin: 20px 0;">Приглашение отправлено на ваш email</p>
+                
+                <button class="btn btn-primary" id="finishRegistration">Подтвердить присутствие</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../javascript/bal.js"></script>
+    <script src="../javascript/modal.js"></script>
+
+</body>
+</html>
