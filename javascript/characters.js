@@ -86,3 +86,11 @@ function displayCharacters(characters) {
     document.getElementById("filterStatus").onchange = () => displayCharacters(characters);
     document.getElementById("searchCharacter").oninput = () => displayCharacters(characters);
 })();
+
+
+
+
+
+////////////////
+
+

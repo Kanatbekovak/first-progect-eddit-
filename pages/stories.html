@@ -1,69 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="../css/history.css">
-    <link rel="stylesheet" href="../css/modal.css">
+    <title>Истории — Bridgerton Society</title>
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/stories.css">
+    <link rel="stylesheet" href="../css/modal.css">
 </head>
 <body>
 
-    <header id="header">
-        <div class="logo">Bridgerton Society</div>
-        <nav>
-            <ul>
-                <li><a href="/index.html" class="nav-link active">Главная</a></li>
-                <li><a href="/pages/bal.html" class="nav-link">Расписание балов</a></li>
-                <li><a href="/pages/characters.html" class="nav-link">Персонажи</a></li>
-                <li><a href="/pages/history.html" class="nav-link">История</a></li>
-                <li><a href="/pages/test.html" class="nav-link">Кто ты?</a></li>
-                <li><a href="/pages/society.html" class="nav-link">Сообщество</a></li>
-            </ul>
-        </nav>
-    </header>
+<header id="header">
+    <div class="logo">Bridgerton Society</div>
+    <nav>
+        <ul>
+            <li><a href="/index.html" class="nav-link">Главная</a></li>
+            <li><a href="/pages/bal.html" class="nav-link">Расписание балов</a></li>
+            <li><a href="/pages/characters.html" class="nav-link">Персонажи</a></li>
+            <li><a href="/pages/stories.html" class="nav-link active">Истории</a></li>
+            <li><a href="/pages/society.html" class="nav-link">Сообщество</a></li>
+        </ul>
+    </nav>
+</header>
 
-<section id="history" class="page">
-    <h2 class="section-title">Истории любви</h2>
 
-    <div class="couples-grid">
-
-        <div class="couple-card" data-id="daphne-simon">
-            <img src="https://i.pinimg.com/564x/01/83/89/0183895a35cf9797e6e1e8152ef74935.jpg" alt="">
-            <h3>Дафна & Саймон</h3>
-            <p>История страсти и притворного романа, ставшего настоящей любовью.</p>
-            <button class="btn show-story">Читать историю</button>
-        </div>
-
-        <div class="couple-card" data-id="anthony-kate">
-            <img src="https://i.pinimg.com/564x/48/82/3a/48823a065fcc5f0d7dba5620f7145d03.jpg" alt="">
-            <h3>Энтони & Кейт</h3>
-            <p>История врагов, которые не смогли сопротивляться притяжению.</p>
-            <button class="btn show-story">Читать историю</button>
-        </div>
-
-        <div class="couple-card" data-id="colin-penelope">
-            <img src="https://i.pinimg.com/736x/0c/b4/82/0cb482fb065f87de1a7109a2e59954f9.jpg" alt="">
-            <h3>Колин & Пенелопа</h3>
-            <p>История долгой дружбы, скрытых чувств и раскрытой тайны.</p>
-            <button class="btn show-story">Читать историю</button>
-        </div>
-
-    </div>
+<section id="stories" class="page active">
+    <h2 class="section-title">Истории прошлых балов</h2>
+    <div id="storiesGrid" class="stories-grid"></div>
+    <div id="storyDetail" class="story-detail"></div>
 </section>
-
-
-<!-- Модалка истории -->
-<div class="modal" id="storyModal">
-    <div class="modal-content story-modal-content">
-        <button class="close-btn" id="closeStoryModal">&times;</button>
-
-        <h2 id="storyTitle"></h2>
-        <p id="storyText"></p>
-    </div>
-</div>
-
 
 
      <!-- Футер -->
@@ -80,17 +45,18 @@
                 <li><a href="/index.html">Главная</a></li>
                 <li><a href="/pages/bal.html">Расписание балов</a></li>
                 <li><a href="/pages/characters.html">Персонажи</a></li>
-                <li><a href="/pages/history.html">История</a></li>
+                <li><a href="/pages/stories.html">История</a></li>
+                <li><a href="/pages/society.html" class="nav-link">Сообщество</a></li>
             </ul>
         </div>
         
         <div class="footer-section">
             <h4>Контакты</h4>
             <div class="contact-info">
-                <p>📧 Email: society@bridgerton.com</p>
-                <p>📱 Телеграм: @bridgerton_society</p>
-                <p>📸 Инстаграм: @bridgerton_society</p>
-                <p>🎭 Адрес: Лондон, район Мэйфэр</p>
+                <p><a href="society@bridgerton.com">Почта</a></p>
+                <p><a href="@bridgerton_society">Телеграм</a></p>
+                <p><a href="@bridgerton_society">Инстаграм</a></p>
+                <p> Адрес: Лондон, район Мэйфэр</p>
             </div>
         </div>
         
@@ -104,7 +70,7 @@
     </div>
     
     <div class="footer-bottom">
-        <p>&copy; 2024 Bridgerton Society. Все права защищены. | Сделано с 💎 для истинных ценителей элегантности</p>
+        <p>&copy; 2025.11.21 Bridgerton Society. Все права защищены. | Сделано с 💎 для истинных ценителей элегантности</p>
     </div>
 </footer>
 
@@ -205,8 +171,7 @@
         </div>
     </div>
 
-    <script src="../javascript/history.js"></script>
-    <script src="../javascript/modal.js"></script>
 
+<script src="../javascript/stories.js"></script>
 </body>
 </html>

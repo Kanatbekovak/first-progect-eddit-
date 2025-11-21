@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Весенний Бал Расцвета",
+    "date": "15 апреля 2025",
+    "location": "Сады Кенсингтона",
+    "description": "Зал был украшен живыми цветами, пастельными тканями и свечами. Музыка скрипачей создавала атмосферу весенней романтики. Главной гостьей вечера была Дафна Бриджертон, гости наслаждались лёгкой беседой и танцами.",
+    "image": "https://media.istockphoto.com/id/1181669274/photo/trees-and-lights-reflected-in-water.webp?a=1&b=1&s=612x612&w=0&k=20&c=FKAwFbdiRJFLBg3csk5ODQMu7O0tL-yDm96jT6Oof20=",
+    "video": "https://www.youtube.com/embed/2CCH8AKibvg",
+    "theme": "Цветущие сады и романтика весны",
+    "guestsCount": 120,
+    "mainGuest": "Дафна Бриджертон",
+    "menu": ["Фруктовые тарталетки", "Шампанское", "Шоколадный торт"]
+  },
+  {
+    "title": "Летний Бал Морской Пены",
+    "date": "20 июля 2025",
+    "location": "Брайтон Пэвильон",
+    "description": "Бал проходил на побережье с морской тематикой. Гости наслаждались видом на море, лёгкими тканями и музыкой с флейтами и арфой. Главным гостем вечера был Энтони Бриджертон.",
+    "image": "https://media.istockphoto.com/id/475161298/photo/sunset.webp?a=1&b=1&s=612x612&w=0&k=20&c=hO78Yprikw2C7iGBeSuYDxTp5W2DTOheNogA86K59C8=",
+    "video": "https://www.youtube.com/embed/BabEsaDKRhw",
+    "theme": "Морская романтика",
+    "guestsCount": 150,
+    "mainGuest": "Энтони Бриджертон",
+    "menu": ["Коктейли с морской пеной", "Салаты с морепродуктами", "Лёгкие пирожные"]
+  },
+  {
+    "title": "Осенний Бал Золотых Листьев",
+    "date": "12 октября 2025",
+    "location": "Хэмптон-Корт",
+    "description": "Зал был украшен золотыми и красными листьями, свечами и яркими тканями. Музыка струнного квартета задавала осеннее настроение. Главной гостьей вечера была Пенелопа Фезерингтон.",
+    "image": "https://images.unsplash.com/photo-1487252015168-776961549aca?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fCVEMCU5MSVEMCVCMCVEMCVCQiUyMCVEMCU5QyVEMCVCRSVEMSU4MCVEMSU4MSVEMCVCQSVEMCVCOCVEMSU4NSUyMCVEMCU5NyVEMCVCMiVEMSU5MSVEMCVCNyVEMCVCNHxlbnwwfHwwfHx8MA%3D%3D",
+    "video": "https://www.youtube.com/embed/3qLVTpDrRWM",
+    "theme": "Золотая осень и уютные вечера",
+    "guestsCount": 130,
+    "mainGuest": "Пенелопа Фезерингтон",
+    "menu": ["Ореховые пирожные", "Глинтвейн", "Яблочные тарталетки"]
+  },
+  {
+    "title": "Зимний Бал Серебряных Снежинок",
+    "date": "15 декабря 2025",
+    "location": "Бленхеймский дворец",
+    "description": "Зал украшен серебряными снежинками, ледяными канделябрами и мерцающими гирляндами. Музыка фортепиано создаёт атмосферу зимней сказки. Главным гостем вечера был Колин Бриджертон.",
+    "image": "https://images.unsplash.com/photo-1671457703190-b9e9361d58f9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8JUQwJTlCJUQwJUI1JUQxJTgyJUQwJUJEJUQwJUI4JUQwJUI5JTIwJUQwJTkxJUQwJUIwJUQwJUJCJTIwJUQwJTlCJUQxJTgzJUQwJUJEJUQxJThCfGVufDB8fDB8fHww",
+    "video": "https://www.youtube.com/embed/cePX6cbdNog",
+    "theme": "Сказка зимнего вечера",
+    "guestsCount": 160,
+    "mainGuest": "Колин Бриджертон",
+    "menu": ["Шоколадный фондю", "Сливочные пирожные", "Шампанское"]
+  }
+]

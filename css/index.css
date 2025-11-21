@@ -449,6 +449,12 @@
     border-left: 4px solid var(--gold);
 }
 
+.ball-image img {
+    width: 100%;     
+    max-height: 300px; 
+    object-fit: cover;
+    display: block;
+}
 
 
 .wrapper {
@@ -460,5 +466,3 @@
 .main-content {
     flex: 1;
 }
-
-

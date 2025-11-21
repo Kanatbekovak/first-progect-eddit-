@@ -1,0 +1,78 @@
+.section-title {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.story-card {
+    background: #fff;
+    border: 2px solid #e8d9ff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.story-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.story-card h3 {
+    margin: 10px 0 5px 0;
+    text-align: center;
+}
+
+.story-card p {
+    padding: 0 10px 10px 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* Карточка деталей */
+.story-detail {
+    display: none;
+    background: #fff;
+    border: 2px solid #e8d9ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px;
+    position: relative;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+.story-detail h2 {
+    margin-top: 0;
+}
+
+.close-detail {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.detail-image {
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+

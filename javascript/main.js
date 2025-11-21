@@ -81,5 +81,3 @@ carousel.addEventListener('mouseleave', () => {
         updateCarousel();
     }, 5000);
 });
-
-

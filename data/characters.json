@@ -5,23 +5,23 @@
         "status": "Леди",
         "age": 21,
         "bio": "Старшая дочь семьи Бриджертонов, ставшая бриллиантом сезона. Известна своей добротой и решимостью.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/4/4f/DaphneS1.jpg"
+        "image": "https://i.pinimg.com/736x/51/f7/14/51f714d2839d1e0816c27d764aebaff1.jpg"
     },
     {
-        "name": "Саймон Бассе",
+        "name": "Саймон Бассет",
         "family": "Гастингсы",
         "status": "Герцог",
         "age": 29,
         "bio": "Герцог Гастингский. Холодный, умный, загадочный — на деле глубоко ранимый мужчина.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/6/6c/SimonS1.jpg"
+        "image": "https://i.pinimg.com/736x/c0/2f/21/c02f213f999a067cc9595a69fbfcafce.jpg"
     },
     {
         "name": "Энтони Бриджертон",
         "family": "Бриджертоны",
-        "status": "Висконт",
+        "status": "Виконт",
         "age": 30,
         "bio": "Глава семьи Бриджертонов. Строгий, эмоциональный и преданный своей семье.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/4/46/AnthonyS2Promo.jpg"
+        "image": "https://i.pinimg.com/736x/97/46/f0/9746f029c422d0d48f4d3c59c1d8e9c1.jpg"
     },
     {
         "name": "Кейт Шарма",
@@ -29,7 +29,7 @@
         "status": "Леди",
         "age": 26,
         "bio": "Упрямая, блестящая и стойкая женщина, прибывшая в Лондон ради судьбы своей сестры.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/2/28/KateSharmaPromoS2.jpg"
+        "image": "https://i.pinimg.com/1200x/bf/98/9b/bf989bac232fead1153e3f3bb6aaae1a.jpg"
     },
     {
         "name": "Пенелопа Фезерингтон",
@@ -37,7 +37,7 @@
         "status": "Леди",
         "age": 19,
         "bio": "Скромная, недооценённая девушка. Тайная Леди Уистлдаун.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/0/06/PenelopeS3Promo.jpg"
+        "image": "https://i.pinimg.com/736x/b6/31/05/b631050eee0c859b2707ff147f066e3f.jpg"
     },
     {
         "name": "Колин Бриджертон",
@@ -45,7 +45,7 @@
         "status": "Мистер",
         "age": 24,
         "bio": "Очаровательный авантюрист с добрым сердцем и романтической натурой.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/b/b1/ColinS3Promo.jpg"
+        "image": "https://i.pinimg.com/1200x/43/2c/65/432c6580ab0cd3981c05578ffd9059fb.jpg"
     },
     {
         "name": "Элоиза Бриджертон",
@@ -53,7 +53,7 @@
         "status": "Леди",
         "age": 20,
         "bio": "Молодая и независимая, с острым умом и любопытством, всегда ищет приключений.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/1/14/EloiseS1.jpg"
+        "image": "https://i.pinimg.com/736x/1e/73/ea/1e73ea0353f9cdf2c73defd16281670b.jpg"
     },
     {
         "name": "Бенедикт Бриджертон",
@@ -61,6 +61,6 @@
         "status": "Мистер",
         "age": 23,
         "bio": "Творческий, остроумный и харизматичный молодой человек, который любит музыку и театр.",
-        "image": "https://static.wikia.nocookie.net/bridgerton/images/2/20/BenedictS1.jpg"
+        "image": "https://i.pinimg.com/736x/e7/16/5f/e7165f5cb88d903920b690da8872b686.jpg"
     }
 ]
